@@ -1,0 +1,7 @@
+set tabsize 4       # changes from the default tab of 8 spaces
+set tabstospaces    # allows you to use the tab key for inserting spaces
+set softwrap        # wraps lines so that you can see them without scrolling
+set atblanks        # softwraps at whitespace rather than whenever
+set autoindent      # once you indent, indents the next line
+set linenumbers     # displays line numbers at the beginning, useful for
+                    # coding
